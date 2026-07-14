@@ -1,0 +1,2 @@
+
+print('given to freind')
